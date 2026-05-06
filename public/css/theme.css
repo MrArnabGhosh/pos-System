@@ -1,0 +1,17 @@
+:root{
+    --primary: #f59e0b;
+    --secondary: #d97706;
+
+    --primary-rgb: 245,158,11;
+    --secondary-rgb: 217,119,6;
+
+    --bg-dark: #111827;
+    --bg-mid: #1f2937;
+    --bg-light: #3f2a00;
+
+    --text: #ffffff;
+    --text-soft: rgba(255,255,255,.72);
+
+    --glass: rgba(255,255,255,.08);
+    --glass-border: rgba(255,255,255,.12);
+}

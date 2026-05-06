@@ -445,3 +445,78 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* =========================================
+   OTP VERIFICATION PAGE EXTRA STYLES
+========================================= */
+.otp-email-box {
+    margin-bottom: 18px;
+}
+
+.otp-email-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #cbd5e1;
+}
+
+.otp-email-value {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    background: rgba(15, 23, 42, 0.55);
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 600;
+    word-break: break-word;
+}
+
+.otp-divider {
+    height: 1px;
+    background: rgba(148, 163, 184, 0.12);
+    margin: 18px 0;
+}
+
+.auth-secondary-btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    padding: 14px 18px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 800;
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(148, 163, 184, 0.10);
+    transition: 0.3s ease;
+}
+
+.auth-secondary-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.auth-footer-links {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.auth-footer-links p {
+    margin: 0;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.auth-footer-links a {
+    color: #67e8f9;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-footer-links a:hover {
+    text-decoration: underline;
+}
